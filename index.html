@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EMPLOYEE ATTENDANCE DASHBOARD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>EMPLOYEE ATTENDANCE DASHBOARD</h1>
+    <form id="form">
+        <label>EMPLOYEE ID</label>
+        <input type="text" id="id"><br><br>
+
+        <label>EMPLOYEE Name</label>
+        <input type="text" id="name"><br><br>
+
+        <label>Department</label>
+        <input type="text" id="dept"><br><br>
+
+        <label>Working Days</label>
+        <input type="number" id="working"><br><br>
+
+        <label>Present Days</label>
+        <input type="number" id="present"><br><br>
+
+        <label>Leave Days</label>
+        <input type="number" id="leave"><br><br>
+
+        <button type="button" onclick="addData()"></button>
+
+        </form>
+        <br>
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>ATTENDANCE</th>
+                <th>Status</th>
+            </tr>
+            <tbody id="result"></tbody>
+        </table>
+        <script src="script.js"></script>
+
+</body>
+</html>
